@@ -4,7 +4,9 @@
   "private": true,
   "description": "x402 Verified by ForgeMesh: x402 sellers with a settled on-chain payment behind every row, a recomputable 0-100 score, and a live README badge.",
   "license": "MIT",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "validate": "node scripts/validate.js --all",
     "build": "node scripts/build.js",
@@ -17,5 +19,8 @@
     "ajv-formats": "^3.0.1",
     "dotenv": "^16.4.0",
     "viem": "^2.21.0"
+  },
+  "overrides": {
+    "ws": "^8.23.2"
   }
 }
